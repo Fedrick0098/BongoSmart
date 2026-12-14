@@ -23,3 +23,65 @@
 .admin-tool-item span{color:#218b78;font-size:12px}
 .admin-note{background:#fff8e8;color:#7a5a1d;border-radius:8px;padding:13px;font-size:13px;line-height:1.6;margin-top:22px}
 @media(max-width:480px){.admin-body{padding:24px 14px}.admin-panel{padding:22px 18px}}
+
+
+/* Mobile-first refinements: keep every section inside the phone viewport */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+img,svg,video{max-width:100%;height:auto}
+.site-header{gap:12px;min-width:0}
+.site-header nav{min-width:0;gap:clamp(8px,2.5vw,20px)}
+.site-header nav a{white-space:nowrap}
+.hero,.tools-section,.about-section{width:100%;min-width:0}
+.hero-copy,.section-heading,.tool-card,.about-section>div,.about-section>p{min-width:0;overflow-wrap:anywhere}
+.tool-card{height:100%}
+.calculator-panel{width:calc(100% - 2 * max(8vw,24px));min-width:0}
+.calc-fields,.field{min-width:0}
+footer{display:flex;flex-direction:column;align-items:stretch;gap:12px}
+.footer-main{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.footer-copy{margin:0;line-height:1.6}
+.company-credit{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.company-credit a{color:#16816f;font-weight:850;text-decoration:none}
+.company-credit a:hover{text-decoration:underline}
+@media(max-width:600px){
+  .site-header{height:auto;min-height:64px;padding:12px 16px;align-items:center;flex-wrap:wrap}
+  .brand{font-size:19px;gap:6px}
+  .brand-mark{width:29px;height:29px;font-size:16px}
+  .site-header nav{width:100%;justify-content:space-between;gap:8px}
+  .site-header nav a{font-size:13px}
+  .lang-button{padding:8px 12px;font-size:12px}
+  .hero{grid-template-columns:minmax(0,1fr);padding:42px 20px 30px;gap:0;min-height:0}
+  .hero h1{font-size:clamp(34px,9vw,46px);letter-spacing:-1.7px;overflow-wrap:break-word}
+  .hero-lead{font-size:15px;line-height:1.65}
+  .hero-art{height:185px;width:100%;max-width:360px;margin:8px auto 0;overflow:hidden}
+  .art-orb{width:170px;height:170px;right:calc(50% - 85px);top:7px}
+  .art-card{min-width:135px;padding:13px 15px}
+  .art-card strong{font-size:29px}
+  .card-one{left:0;top:8px}
+  .card-two{right:0;bottom:5px}
+  .tools-section{padding:48px 18px 54px}
+  .section-heading{margin-bottom:22px}
+  .section-heading h2,.about-section h2{font-size:29px;letter-spacing:-.8px}
+  .tool-grid{grid-template-columns:minmax(0,1fr);gap:13px}
+  .tool-card{padding:21px;border-radius:12px}
+  .calculator-panel{width:calc(100% - 36px);margin:0 18px 42px;padding:21px 17px}
+  .calc-fields{grid-template-columns:minmax(0,1fr);gap:12px}
+  .about-section{grid-template-columns:minmax(0,1fr);padding:44px 20px;gap:12px}
+  footer{padding:22px 18px}
+}
+@media(min-width:601px) and (max-width:760px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,.8fr);padding-left:5vw;padding-right:5vw;gap:14px}
+  .hero h1{font-size:clamp(34px,5.5vw,44px)}
+  .tools-section,.about-section{padding-left:5vw;padding-right:5vw}
+  .tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tool-card:last-child{grid-column:1/-1}
+}
+@media(max-width:360px){
+  .site-header{padding-left:12px;padding-right:12px}
+  .site-header nav{gap:6px}
+  .site-header nav a{font-size:12px}
+  .lang-button{padding:7px 9px}
+  .hero{padding-left:16px;padding-right:16px}
+  .art-card{min-width:122px;padding:11px 12px}
+  .tools-section{padding-left:14px;padding-right:14px}
+  .calculator-panel{width:calc(100% - 28px);margin-left:14px;margin-right:14px}
+}
