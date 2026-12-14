@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BongoSmart inakupa zana za bure kwa wanafunzi, wafanyakazi na wafanyabiashara Tanzania.">
+  <meta name="theme-color" content="#102a43">
+  <title>BongoSmart — Zana za Bure kwa Watanzania</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="BongoSmart mwanzo"><span class="brand-mark">B</span>Bongo<span>Smart</span></a>
+    <nav aria-label="Urambazaji mkuu">
+      <a href="#zana">Zana</a><a href="#kuhusu">Kuhusu</a>
+      <button id="langToggle" class="lang-button" type="button">English</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-sw="JUKWAA LA KIDIGITALI TANZANIA" data-en="TANZANIA DIGITAL TOOLKIT">JUKWAA LA KIDIGITALI TANZANIA</p>
+        <h1 data-sw="Rahisisha maisha yako kwa zana za bure." data-en="Make everyday tasks easier with free tools.">Rahisisha maisha yako kwa zana za bure.</h1>
+        <p class="hero-lead" data-sw="Mahesabu na huduma rahisi kwa wanafunzi, wafanyakazi na wajasiriamali wa Tanzania." data-en="Simple calculators and services for students, workers and entrepreneurs in Tanzania.">Mahesabu na huduma rahisi kwa wanafunzi, wafanyakazi na wajasiriamali wa Tanzania.</p>
+        <a class="primary-link" href="#zana" data-sw="Gundua zana ↓" data-en="Explore tools ↓">Gundua zana ↓</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card card-one"><span> GPA </span><strong>4.2</strong><small>Academic progress</small></div>
+        <div class="art-card card-two"><span> TZS </span><strong>+18%</strong><small>Business growth</small></div>
+        <div class="art-orb"></div>
+      </div>
+    </section>
+    <section id="zana" class="tools-section">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-sw="ANZA HAPA" data-en="GET STARTED">ANZA HAPA</p><h2 data-sw="Zana zinazokusaidia" data-en="Tools that help you">Zana zinazokusaidia</h2></div>
+        <p data-sw="Chagua huduma, weka taarifa zako, pata matokeo papo hapo." data-en="Choose a tool, enter your details and get instant results.">Chagua huduma, weka taarifa zako, pata matokeo papo hapo.</p>
+      </div>
+      <div class="tool-grid">
+        <article class="tool-card">
+          <div class="tool-icon purple">▦</div><p class="tool-tag">ELIMU</p><h3 data-sw="Kikokotoo cha GPA" data-en="GPA Calculator">Kikokotoo cha GPA</h3>
+          <p data-sw="Kokotoa GPA yako kwa kutumia grade points na credits." data-en="Calculate your GPA using grade points and credits.">Kokotoa GPA yako kwa kutumia grade points na credits.</p>
+          <button class="tool-open" data-tool="gpa" data-sw="Fungua kikokotoo →" data-en="Open calculator →">Fungua kikokotoo →</button>
+        </article>
+        <article class="tool-card">
+          <div class="tool-icon green">↗</div><p class="tool-tag">BIASHARA</p><h3 data-sw="Faida ya biashara" data-en="Business Profit">Faida ya biashara</h3>
+          <p data-sw="Jua faida au hasara baada ya kutoa gharama." data-en="Find your profit or loss after expenses.">Jua faida au hasara baada ya kutoa gharama.</p>
+          <button class="tool-open" data-tool="profit" data-sw="Kokotoa faida →" data-en="Calculate profit →">Kokotoa faida →</button>
+        </article>
+        <article class="tool-card">
+          <div class="tool-icon orange">₮</div><p class="tool-tag">FEDHA</p><h3 data-sw="Mkopo na riba" data-en="Loan & Interest">Mkopo na riba</h3>
+          <p data-sw="Kadiria riba rahisi na jumla ya marejesho." data-en="Estimate simple interest and total repayment.">Kadiria riba rahisi na jumla ya marejesho.</p>
+          <button class="tool-open" data-tool="loan" data-sw="Kokotoa mkopo →" data-en="Calculate loan →">Kokotoa mkopo →</button>
+        </article>
+      </div>
+    </section>
+    <section id="calculator" class="calculator-panel" hidden>
+      <div class="calc-top"><div><p class="eyebrow">BONGOSMART TOOL</p><h2 id="calcTitle">Kikokotoo</h2></div><button id="closeCalc" class="close-button" aria-label="Funga kikokotoo">×</button></div>
+      <div id="calcFields" class="calc-fields"></div>
+      <button id="calculate" class="calculate-button">Kokotoa</button>
+      <p id="result" class="result" aria-live="polite">Jibu lako litaonekana hapa.</p>
+      <p class="disclaimer" id="calcNote">Matokeo ni makadirio ya kukusaidia kupanga.</p>
+    </section>
+    <section id="kuhusu" class="about-section">
+      <div><p class="eyebrow" data-sw="KWA WATANZANIA" data-en="MADE FOR TANZANIANS">KWA WATANZANIA</p><h2 data-sw="Maarifa na zana, bila gharama." data-en="Useful knowledge and tools, at no cost.">Maarifa na zana, bila gharama.</h2></div>
+      <p data-sw="BongoSmart inalenga kurahisisha kazi ndogo za kila siku kwa kutumia huduma za kidigitali zilizo wazi, nyepesi na zinazofanya kazi vizuri kwenye simu." data-en="BongoSmart aims to simplify everyday tasks with accessible, lightweight digital services that work well on phones.">BongoSmart inalenga kurahisisha kazi ndogo za kila siku kwa kutumia huduma za kidigitali zilizo wazi, nyepesi na zinazofanya kazi vizuri kwenye simu.</p>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">B</span>Bongo<span>Smart</span></a><p>© <span id="year"></span> BongoSmart. <span data-sw="Imejengwa kwa ajili ya Tanzania." data-en="Built for Tanzania.">Imejengwa kwa ajili ya Tanzania.</span></p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
