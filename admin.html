@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#102a43">
+  <title>Admin — BongoSmart</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="admin-body">
+  <main class="admin-wrap">
+    <a class="brand admin-brand" href="/"><span class="brand-mark">B</span>Bongo<span>Smart</span></a>
+    <section id="loginPanel" class="admin-panel" hidden>
+      <p class="eyebrow">SEHEMU YA USIMAMIZI</p>
+      <h1>Admin Login</h1>
+      <p class="admin-muted">Ingia ili kusimamia BongoSmart. Wageni hawahitaji kuingia.</p>
+      <form id="loginForm">
+        <label for="username">Username</label>
+        <input id="username" name="username" autocomplete="username" required maxlength="100">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required maxlength="256">
+        <button class="calculate-button admin-submit" type="submit">Ingia kwenye Dashboard</button>
+      </form>
+      <p id="loginMessage" class="admin-message" role="alert"></p>
+      <a class="admin-back" href="/">← Rudi kwenye website</a>
+    </section>
+    <section id="dashboardPanel" class="admin-panel" hidden>
+      <div class="admin-heading">
+        <div><p class="eyebrow">BONGOSMART CONTROL CENTER</p><h1>Admin Dashboard</h1></div>
+        <button id="logoutButton" class="close-button" type="button" aria-label="Toka">↗</button>
+      </div>
+      <p id="welcomeText" class="admin-muted"></p>
+      <div class="admin-status"><span class="status-dot"></span><span>Public website iko wazi kwa wageni bila login.</span></div>
+      <h2>Muhtasari wa mfumo</h2>
+      <div id="toolList" class="admin-tool-list"></div>
+      <p class="admin-note">Hii ni hatua ya kwanza ya dashboard. Sehemu za kusimamia makala, zana na matangazo zitaongezwa baada ya kuhifadhi data kwenye database salama.</p>
+      <a class="admin-back" href="/">Fungua public website ↗</a>
+    </section>
+  </main>
+  <script src="/admin.js"></script>
+</body>
+</html>
